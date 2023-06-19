@@ -106,34 +106,34 @@ Introduce an application which would gather many of the above activities into on
 * Patients list
  <br />GET api/v1/patients
 * Patient details
- GET api/v1/patients/{patientId}
+ <br />GET api/v1/patients/{patientId}
 
 ## Schedules API
 * List of schedules for patients
- GET api/v1/schedules
+ <br />GET api/v1/schedules
 * Schedule details
- GET api/v1/schedules/{scheduleId}
+ <br />GET api/v1/schedules/{scheduleId}
 * Create schedule
- POST api/v1/schedules
+ <br />POST api/v1/schedules
 * Update schedule
- PUT api/v1/schedules/{scheduleId}
+ <br />PUT api/v1/schedules/{scheduleId}
 * Update schedule
- PATCH api/v1/schedules/{scheduleId}
+ <br />PATCH api/v1/schedules/{scheduleId}
 
 ## Orders API
 * Orders list
- GET api/v1/orders
+ <br />GET api/v1/orders
 * Order details
- GET api/v1/orders/{orderId}
+ <br />GET api/v1/orders/{orderId}
 * Orders list
- GET api/v1/schedules/{scheduleId}/orders
+ <br />GET api/v1/schedules/{scheduleId}/orders
 
 
 ## Providers API
 * Provider list
- GET api/v1/providers
+ <br />GET api/v1/providers
 * Providers details
- GET api/v1/providers/{providerId}
+ <br />GET api/v1/providers/{providerId}
 
 
 
