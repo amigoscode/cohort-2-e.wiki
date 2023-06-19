@@ -104,7 +104,7 @@ Introduce an application which would gather many of the above activities into on
 
 ## Patients API
 * Patients list
- \GET api/v1/patients
+ <br />GET api/v1/patients
 * Patient details
  GET api/v1/patients/{patientId}
 
