@@ -120,6 +120,12 @@ Introduce an application which would gather many of the above activities into on
 * Update schedule
  <br />PATCH api/v1/schedules/{scheduleId}
 
+## Schedule Versions API
+* Schedule versions list
+ <br />GET api/v1/schedules/{scheduleId}/versions
+* Schedule version
+ <br />GET api/v1/schedules/{scheduleId}/versions/{versionId}
+
 ## Orders API
 * Orders list
  <br />GET api/v1/orders
@@ -134,6 +140,10 @@ Introduce an application which would gather many of the above activities into on
  <br />GET api/v1/providers
 * Providers details
  <br />GET api/v1/providers/{providerId}
+* Create provider
+ <br />POST api/v1/providers
+* Update provider
+ <br />PUT api/v1/providers/{providerId}
 
 
 
