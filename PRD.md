@@ -100,4 +100,43 @@ Introduce an application which would gather many of the above activities into on
 * Application Database
 ![internalDB](https://github.com/amigoscode/cohort-2-e/assets/120387890/c80216a8-98a5-4277-97f5-0bfd217cfd07)
 
+# API Design
+
+## Patients API
+* Patients list
+ GET api/v1/patients
+* Patient details
+ GET api/v1/patients/{patientId}
+
+## Schedules API
+* List of schedules for patients
+ GET api/v1/schedules
+* Schedule details
+ GET api/v1/schedules/{scheduleId}
+* Create schedule
+ POST api/v1/schedules
+* Update schedule
+ PUT api/v1/schedules/{scheduleId}
+* Update schedule
+ PATCH api/v1/schedules/{scheduleId}
+
+## Orders API
+* Orders list
+ GET api/v1/orders
+* Order details
+ GET api/v1/orders/{orderId}
+* Orders list
+ GET api/v1/schedules/{scheduleId}/orders
+
+
+## Providers API
+* Provider list
+ GET api/v1/providers
+* Providers details
+ GET api/v1/providers/{providerId}
+
+
+
+
+
 
