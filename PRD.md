@@ -134,6 +134,13 @@ Introduce an application which would gather many of the above activities into on
 * Orders list
  <br />GET api/v1/schedules/{scheduleId}/orders
 
+## Email API
+* Emails list
+ <br />GET api/v1/emails
+* Emails details
+ <br />GET api/v1/emails/{emailId}
+* Email methods
+ <br />POST api/v1/emails/{emailId}/methods
 
 ## Providers API
 * Provider list
