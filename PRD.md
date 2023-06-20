@@ -98,7 +98,7 @@ Introduce an application which would gather many of the above activities into on
 ![existingDB](https://github.com/amigoscode/cohort-2-e/assets/120387890/9d59d4ad-9bff-4e06-89da-7d211c95bd98)
 
 * Application Database
-![internalDB](https://github.com/amigoscode/cohort-2-e/assets/120387890/c80216a8-98a5-4277-97f5-0bfd217cfd07)
+![internalDB](https://github.com/amigoscode/cohort-2-e/assets/120387890/159bba38-d19d-424d-be15-c29e9c34fa47)
 
 # API Design
 
