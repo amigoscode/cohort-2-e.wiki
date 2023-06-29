@@ -102,6 +102,18 @@ Introduce an application which would gather many of the above activities into on
 
 # API Design
 
+## Users API
+* Users list
+ <br />GET api/v1/users
+* Patient details
+ <br />GET api/v1/users/{userId}
+* Create user
+ <br />POST api/v1/users
+* Update user
+ <br />PUT api/v1/users/{userId}
+* Delete user
+ <br />DELETE api/v1/users/{userId}
+
 ## Patients API
 * Patients list
  <br />GET api/v1/patients
